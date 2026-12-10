@@ -64,23 +64,9 @@ public class TeachingAssistant extends UniversityPerson
 
     @Override
     public double calculateTuitionOrStipend() {
-        /* 
-        if (units <= 0 || enrolledCourses.IsEmpty()) {
-            tuitionBalance = 0.0; 
-            return tuitionBalance; 
-        } 
-        */
         double grossTuition = (units * 2800.0) + 6000.0;
         tuitionBalance = grossTuition - monthlyStipend - amountPaid;
-        /*
-        double netBalance = grossTuition - monthlyStipend - amountPaid;
-        if (netBalance < 0.0) {
-            tuitionBalance = 0.0;
-        } else { 
-            tuitionBalance = netBalance; 
-        }
-        return tuitionBalance; 
-        */ 
+    
         if (tuitionBalance < 0) {
         tuitionBalance = 0;
     }
