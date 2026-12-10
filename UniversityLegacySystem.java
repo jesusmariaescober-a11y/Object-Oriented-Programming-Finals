@@ -318,8 +318,8 @@ public class UniversityLegacySystem {
         }
     }
                                                                                                                 
-    private static Double readDouble() { //pag TRY garo siya risky code pero kung magana edi magana , pero kung dae i rrun niya si CATCH, siya si mahandle katong unique errors arog kayang
-        try {                           //numberformatexception, pero baad ribayan tapa wahahahahahhaha, maybe
+    private static Double readDouble() { 
+        try {                           
             return Double.parseDouble(scanner.nextLine().trim());
         } catch (NumberFormatException e) {
             System.out.println("[ERROR] Please enter a valid number.");
