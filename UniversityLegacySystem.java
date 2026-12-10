@@ -62,7 +62,7 @@ public class UniversityLegacySystem {
 
     private static void printMenu() { //menu display 
         System.out.println("\n=======================================================");
-        System.out.println("      UNIVERSITY ENROLLMENT & BILLING SYSTEM (v2)      ");
+        System.out.println("      UNIVERSITY ENROLLMENT & BILLING SYSTEM (v1)      ");
         System.out.println("=======================================================");
         System.out.println("1. List All Registered Records");
         System.out.println("2. Register New Person");
