@@ -1,3 +1,0 @@
-interface AcademicRecord {
-    void issueTranscriptOrRecord();
-}
