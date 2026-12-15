@@ -1,0 +1,3 @@
+interface SystemRegistrable {
+    void registerToSystem();
+}
